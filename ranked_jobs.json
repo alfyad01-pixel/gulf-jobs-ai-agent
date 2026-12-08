@@ -1,44 +1,5 @@
 [
   {
-    "score": 65,
-    "action": "APPLY",
-    "title": "Graduate Process Engineer",
-    "company": "Wood",
-    "location": "Dubai - United Arab Emirates",
-    "experience": "FRESHER",
-    "experience_fit": "EXCELLENT FIT",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Apply. Good match for your profile.",
-    "reasons": [
-      "Fresh graduate / entry-level experience",
-      "Target role matches"
-    ],
-    "concerns": [
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/graduate-process-engineer-jobs-in-dubai-uae-in-wood-0-to-5-years-n-cd-10000245-jid-111126500468",
-    "original_job": {
-      "jobId": "e9d7950389a2c16ca3be3e8c3260f6a3c0106811e47628c8f88016f277f99313",
-      "jobKey": "111126500468",
-      "title": "Graduate Process Engineer",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Dubai - United Arab Emirates",
-      "experienceMin": 0,
-      "experienceMax": 5,
-      "url": "https://www.naukrigulf.com/graduate-process-engineer-jobs-in-dubai-uae-in-wood-0-to-5-years-n-cd-10000245-jid-111126500468",
-      "portalUrl": "https://www.naukrigulf.com/graduate-process-engineer-jobs-in-dubai-uae-in-wood-0-to-5-years-n-cd-10000245-jid-111126500468",
-      "postedAt": "2026-11-11T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
     "score": 60,
     "action": "REVIEW",
     "title": "Chemical Engineer",
@@ -80,352 +41,124 @@
     "history_status": "SEEN"
   },
   {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Senior Process Engineer – Water & Wastewater Treatment ",
-    "company": "Insight 360 Consultants L.L.C-FZ",
-    "location": "Sharjah - United Arab Emirates (UAE)",
+    "score": 60,
+    "action": "REVIEW",
+    "title": "Chemical Engineer",
+    "company": "MBO General Trading",
+    "location": "Dubai - United Arab Emirates (UAE)",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [
-      "process engineer"
+      "chemical engineer"
     ],
-    "education_match": [],
+    "education_match": [
+      "chemical engineer"
+    ],
     "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "action_reason": "Review full description before applying.",
     "reasons": [
-      "Target role matches"
+      "Target role matches",
+      "Chemical / petrochemical education matches"
     ],
     "concerns": [
       "Experience not confirmed",
-      "Education match not confirmed",
       "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/senior-process-engineer-water-wastewater-treatment-jobs-in-sharjah-uae-in-insight-360-consultants-l-l-c-fz-5-to-10-years-n-cd-319105-jid-261026000272",
+    "url": "https://www.naukrigulf.com/chemical-engineer-jobs-in-dubai-uae-in-mbo-general-trading-0-to-4-years-n-cd-383460-jid-191126000156",
     "original_job": {
-      "jobId": "7f411a422b7d93c0fbfe49ee9ab296086dde5feac4712091d6498a8d345e560b",
-      "jobKey": "261026000272",
-      "title": "Senior Process Engineer – Water & Wastewater Treatment ",
-      "company": "Insight 360 Consultants L.L.C-FZ",
-      "companyId": "319105",
-      "location": "Sharjah - United Arab Emirates (UAE)",
-      "experienceMin": 5,
-      "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/senior-process-engineer-water-wastewater-treatment-jobs-in-sharjah-uae-in-insight-360-consultants-l-l-c-fz-5-to-10-years-n-cd-319105-jid-261026000272",
-      "portalUrl": "https://www.naukrigulf.com/senior-process-engineer-water-wastewater-treatment-jobs-in-sharjah-uae-in-insight-360-consultants-l-l-c-fz-5-to-10-years-n-cd-319105-jid-261026000272",
-      "postedAt": "2026-10-26T04:00:00.000Z",
+      "jobId": "856239ed46637c7327c6ac401640f135759bfa2f44957cba7421e0e8e95af748",
+      "jobKey": "191126000156",
+      "title": "Chemical Engineer",
+      "company": "MBO General Trading",
+      "companyId": "383460",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "experienceMin": 0,
+      "experienceMax": 4,
+      "url": "https://www.naukrigulf.com/chemical-engineer-jobs-in-dubai-uae-in-mbo-general-trading-0-to-4-years-n-cd-383460-jid-191126000156",
+      "portalUrl": "https://www.naukrigulf.com/chemical-engineer-jobs-in-dubai-uae-in-mbo-general-trading-0-to-4-years-n-cd-383460-jid-191126000156",
+      "postedAt": "2026-11-19T05:00:00.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
   },
   {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Senior Process Engineer",
-    "company": "WISON ENERGY ENGINEERING (HONG KONG) LIMITED ABU DHABI",
-    "location": "Abu Dhabi - United Arab Emirates (UAE)",
+    "score": 60,
+    "action": "REVIEW",
+    "title": "Chemical Engineer – Water Treatment & Swimming Pool (Technical)",
+    "company": "Confidential Company",
+    "location": "Sharjah , Dubai - United Arab Emirates (UAE)",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [
-      "process engineer"
+      "chemical engineer"
     ],
-    "education_match": [],
+    "education_match": [
+      "chemical engineer"
+    ],
     "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "action_reason": "Review full description before applying.",
     "reasons": [
-      "Target role matches"
+      "Target role matches",
+      "Chemical / petrochemical education matches"
     ],
     "concerns": [
       "Experience not confirmed",
-      "Education match not confirmed",
       "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-abu-dhabi-uae-in-wison-energy-engineering-limited-abu-dhabi-5-to-10-years-n-cd-295473-jid-021126000045",
+    "url": "https://www.naukrigulf.com/chemical-engineer-water-treatment-swimming-pool-jobs-in-sharjah-uae-in-confidential-1-to-3-years-n-jid-021126000129",
     "original_job": {
-      "jobId": "f0591d63ab404a1fa374fdacb4a527e874ce249fddae2cebc03098b1e38f56cb",
-      "jobKey": "021126000045",
-      "title": "Senior Process Engineer",
-      "company": "WISON ENERGY ENGINEERING (HONG KONG) LIMITED ABU DHABI",
-      "companyId": "295473",
-      "location": "Abu Dhabi - United Arab Emirates (UAE)",
-      "experienceMin": 5,
-      "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-abu-dhabi-uae-in-wison-energy-engineering-limited-abu-dhabi-5-to-10-years-n-cd-295473-jid-021126000045",
-      "portalUrl": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-abu-dhabi-uae-in-wison-energy-engineering-limited-abu-dhabi-5-to-10-years-n-cd-295473-jid-021126000045",
+      "jobId": "37ed672e0013464e30c0cdea21c9ea75a143b600f638cc8077c1bc83c09936a4",
+      "jobKey": "021126000129",
+      "title": "Chemical Engineer – Water Treatment & Swimming Pool (Technical)",
+      "company": "Confidential Company",
+      "companyId": "236101",
+      "location": "Sharjah , Dubai - United Arab Emirates (UAE)",
+      "experienceMin": 1,
+      "experienceMax": 3,
+      "url": "https://www.naukrigulf.com/chemical-engineer-water-treatment-swimming-pool-jobs-in-sharjah-uae-in-confidential-1-to-3-years-n-jid-021126000129",
+      "portalUrl": "https://www.naukrigulf.com/chemical-engineer-water-treatment-swimming-pool-jobs-in-sharjah-uae-in-confidential-1-to-3-years-n-jid-021126000129",
       "postedAt": "2026-11-02T05:00:00.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
   },
   {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Process Engineer",
-    "company": "Foodtech Global Trading Co LLC",
-    "location": "Dubai , Sharjah - United Arab Emirates (UAE)",
+    "score": 60,
+    "action": "REVIEW",
+    "title": "BIOCHEMICAL ENGINEER",
+    "company": "MBO General Trading",
+    "location": "Dubai - United Arab Emirates (UAE)",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [
-      "process engineer"
+      "chemical engineer"
     ],
-    "education_match": [],
+    "education_match": [
+      "chemical engineer"
+    ],
     "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "action_reason": "Review full description before applying.",
     "reasons": [
-      "Target role matches"
+      "Target role matches",
+      "Chemical / petrochemical education matches"
     ],
     "concerns": [
       "Experience not confirmed",
-      "Education match not confirmed",
       "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/process-engineer-jobs-in-dubai-uae-in-foodtech-global-trading-co-llc-3-to-8-years-n-cd-381082-jid-281026000252",
+    "url": "https://www.naukrigulf.com/biochemical-engineer-jobs-in-dubai-uae-in-mbo-general-trading-0-years-n-cd-383460-jid-191126000151",
     "original_job": {
-      "jobId": "3a627705219d02a1c99471805ee3a006b9692eacf7ea1056caf469f688871d65",
-      "jobKey": "281026000252",
-      "title": "Process Engineer",
-      "company": "Foodtech Global Trading Co LLC",
-      "companyId": "381082",
-      "location": "Dubai , Sharjah - United Arab Emirates (UAE)",
-      "experienceMin": 3,
-      "experienceMax": 8,
-      "url": "https://www.naukrigulf.com/process-engineer-jobs-in-dubai-uae-in-foodtech-global-trading-co-llc-3-to-8-years-n-cd-381082-jid-281026000252",
-      "portalUrl": "https://www.naukrigulf.com/process-engineer-jobs-in-dubai-uae-in-foodtech-global-trading-co-llc-3-to-8-years-n-cd-381082-jid-281026000252",
-      "postedAt": "2026-10-28T11:26:11.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Process Engineer",
-    "company": "SAVERGLASS",
-    "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/process-engineer-jobs-in-ras-al-khaimah-uae-in-saverglass-5-to-10-years-n-cd-195817-jid-301026000202",
-    "original_job": {
-      "jobId": "29fb044cc58845dc8c3817175c820b100c356dacd852424b77d9e6487f45d535",
-      "jobKey": "301026000202",
-      "title": "Process Engineer",
-      "company": "SAVERGLASS",
-      "companyId": "195817",
-      "location": "Ras Al Khaimah - United Arab Emirates (UAE)",
-      "experienceMin": 5,
-      "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/process-engineer-jobs-in-ras-al-khaimah-uae-in-saverglass-5-to-10-years-n-cd-195817-jid-301026000202",
-      "portalUrl": "https://www.naukrigulf.com/process-engineer-jobs-in-ras-al-khaimah-uae-in-saverglass-5-to-10-years-n-cd-195817-jid-301026000202",
-      "postedAt": "2026-10-30T04:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "PMC Senior Process Engineer",
-    "company": "Wood",
-    "location": "Abu Dhabi - United Arab Emirates",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/pmc-senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-30-years-n-cd-10000245-jid-261126500380",
-    "original_job": {
-      "jobId": "28de7ad2ea94bf773e54e1fba4dd9cde69c781d865cd2c3ce72c84f37394d42f",
-      "jobKey": "261126500380",
-      "title": "PMC Senior Process Engineer",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "experienceMin": 15,
-      "experienceMax": 30,
-      "url": "https://www.naukrigulf.com/pmc-senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-30-years-n-cd-10000245-jid-261126500380",
-      "portalUrl": "https://www.naukrigulf.com/pmc-senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-30-years-n-cd-10000245-jid-261126500380",
-      "postedAt": "2026-11-26T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Senior Process Engineer",
-    "company": "Wood",
-    "location": "Abu Dhabi - United Arab Emirates",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-10-to-20-years-n-cd-10000245-jid-101126500992",
-    "original_job": {
-      "jobId": "6f177841ee9c971e59ecd4e54cd9ffdb0619860c5a5711eded92bd65dc86d2c2",
-      "jobKey": "101126500992",
-      "title": "Senior Process Engineer",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "experienceMin": 10,
-      "experienceMax": 20,
-      "url": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-10-to-20-years-n-cd-10000245-jid-101126500992",
-      "portalUrl": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-10-to-20-years-n-cd-10000245-jid-101126500992",
-      "postedAt": "2026-11-10T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Process Engineer",
-    "company": "Consulenza LLC",
-    "location": "Dubai - United Arab Emirates",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/process-engineer-jobs-in-dubai-uae-in-consulenza-llc-10-to-15-years-n-cd-40006188-jid-201126500954",
-    "original_job": {
-      "jobId": "504032b1cfcbadcd53a0be5b26588c5d11218b738a86ee6bea36186a8764f3f4",
-      "jobKey": "201126500954",
-      "title": "Process Engineer",
-      "company": "Consulenza LLC",
-      "companyId": "40006188",
-      "location": "Dubai - United Arab Emirates",
-      "experienceMin": 10,
-      "experienceMax": 15,
-      "url": "https://www.naukrigulf.com/process-engineer-jobs-in-dubai-uae-in-consulenza-llc-10-to-15-years-n-cd-40006188-jid-201126500954",
-      "portalUrl": "https://www.naukrigulf.com/process-engineer-jobs-in-dubai-uae-in-consulenza-llc-10-to-15-years-n-cd-40006188-jid-201126500954",
-      "postedAt": "2026-11-20T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Lead Process Engineer",
-    "company": "Wood",
-    "location": "Abu Dhabi - United Arab Emirates",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/lead-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-20-years-n-cd-10000245-jid-101126502586",
-    "original_job": {
-      "jobId": "c454c088e30def3cea9a461a5b673691d0973ede0151e8b31fd7e8544926e51e",
-      "jobKey": "101126502586",
-      "title": "Lead Process Engineer",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "experienceMin": 15,
-      "experienceMax": 20,
-      "url": "https://www.naukrigulf.com/lead-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-20-years-n-cd-10000245-jid-101126502586",
-      "portalUrl": "https://www.naukrigulf.com/lead-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-20-years-n-cd-10000245-jid-101126502586",
-      "postedAt": "2026-11-10T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "Senior Process Engineer Operations and Maintenance",
-    "company": "Wood",
-    "location": "Sharjah - United Arab Emirates",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/senior-process-engineer-operations-and-maintenance-jobs-in-sharjah-uae-in-wood-5-to-10-years-n-cd-10000245-jid-061026500648",
-    "original_job": {
-      "jobId": "6aa69a0ec61c10e7e8fd933dc919da1ec0a002c9b3ed153d851daf07e542d22a",
-      "jobKey": "061026500648",
-      "title": "Senior Process Engineer Operations and Maintenance",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Sharjah - United Arab Emirates",
-      "experienceMin": 5,
-      "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/senior-process-engineer-operations-and-maintenance-jobs-in-sharjah-uae-in-wood-5-to-10-years-n-cd-10000245-jid-061026500648",
-      "portalUrl": "https://www.naukrigulf.com/senior-process-engineer-operations-and-maintenance-jobs-in-sharjah-uae-in-wood-5-to-10-years-n-cd-10000245-jid-061026500648",
-      "postedAt": "2026-10-06T09:24:43.000Z",
+      "jobId": "58a1cf9fefef668c2953af1096a83d6ab0f9814ace8a9578dab23b1e99b2b657",
+      "jobKey": "191126000151",
+      "title": "BIOCHEMICAL ENGINEER",
+      "company": "MBO General Trading",
+      "companyId": "383460",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "experienceMin": 0,
+      "experienceMax": 0,
+      "url": "https://www.naukrigulf.com/biochemical-engineer-jobs-in-dubai-uae-in-mbo-general-trading-0-years-n-cd-383460-jid-191126000151",
+      "portalUrl": "https://www.naukrigulf.com/biochemical-engineer-jobs-in-dubai-uae-in-mbo-general-trading-0-years-n-cd-383460-jid-191126000151",
+      "postedAt": "2026-11-19T05:00:00.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
@@ -704,6 +437,45 @@
     "history_status": "SEEN"
   },
   {
+    "score": 40,
+    "action": "LOW PRIORITY",
+    "title": "Pipeline Process Engineer - Oil and Gas Sector ",
+    "company": "Confidential Company",
+    "location": "Al Ahmadi - Kuwait",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [
+      "process engineer"
+    ],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "reasons": [
+      "Target role matches"
+    ],
+    "concerns": [
+      "Experience not confirmed",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/pipeline-process-engineer-oil-and-gas-sector-jobs-in-al-ahmadi-kuwait-in-confidential-10-to-15-years-n-jid-291026000343",
+    "original_job": {
+      "jobId": "86f535a53f43aa3dc87dae36250e60c25be2b5f0d874a126231da09e33bd9a82",
+      "jobKey": "291026000343",
+      "title": "Pipeline Process Engineer - Oil and Gas Sector ",
+      "company": "Confidential Company",
+      "companyId": "190959",
+      "location": "Al Ahmadi - Kuwait",
+      "experienceMin": 10,
+      "experienceMax": 15,
+      "url": "https://www.naukrigulf.com/pipeline-process-engineer-oil-and-gas-sector-jobs-in-al-ahmadi-kuwait-in-confidential-10-to-15-years-n-jid-291026000343",
+      "portalUrl": "https://www.naukrigulf.com/pipeline-process-engineer-oil-and-gas-sector-jobs-in-al-ahmadi-kuwait-in-confidential-10-to-15-years-n-jid-291026000343",
+      "postedAt": "2026-10-29T04:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
     "score": 15,
     "action": "SKIP",
     "title": "PETROCHECMICAL PLANINING ENGINEER ",
@@ -778,42 +550,6 @@
   {
     "score": 15,
     "action": "SKIP",
-    "title": "Technical Sales Engineer – Electrical & Chemical",
-    "company": "Galaxy Enterprises Services Co",
-    "location": "Dammam - Saudi Arabia",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/technical-sales-engineer-electrical-chemical-jobs-in-dammam-saudi-arabia-in-galaxy-enterprises-services-co-3-to-7-years-n-cd-376409-jid-061026000176",
-    "original_job": {
-      "jobId": "32837750767d700b80a00b153ef1eadf3cb4c24d913cf74828daed23f3e34efc",
-      "jobKey": "061026000176",
-      "title": "Technical Sales Engineer – Electrical & Chemical",
-      "company": "Galaxy Enterprises Services Co",
-      "companyId": "376409",
-      "location": "Dammam - Saudi Arabia",
-      "experienceMin": 3,
-      "experienceMax": 7,
-      "url": "https://www.naukrigulf.com/technical-sales-engineer-electrical-chemical-jobs-in-dammam-saudi-arabia-in-galaxy-enterprises-services-co-3-to-7-years-n-cd-376409-jid-061026000176",
-      "portalUrl": "https://www.naukrigulf.com/technical-sales-engineer-electrical-chemical-jobs-in-dammam-saudi-arabia-in-galaxy-enterprises-services-co-3-to-7-years-n-cd-376409-jid-061026000176",
-      "postedAt": "2026-10-06T04:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
     "title": "Senior Cost Estimator",
     "company": "WorleyParsons Arabia Limited Co",
     "location": "Eastern Province - Saudi Arabia",
@@ -842,10 +578,10 @@
       "experienceMax": 5,
       "url": "https://www.naukrigulf.com/senior-cost-estimator-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-worleyparsons-arabia-limited-co-0-to-5-years-n-cd-40001640-jid-071226500822",
       "portalUrl": "https://www.naukrigulf.com/senior-cost-estimator-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-worleyparsons-arabia-limited-co-0-to-5-years-n-cd-40001640-jid-071226500822",
-      "postedAt": "2026-12-07T09:35:31.000Z",
+      "postedAt": "2026-12-07T05:00:00.000Z",
       "source": "naukrigulf.com"
     },
-    "history_status": "NEW"
+    "history_status": "SEEN"
   },
   {
     "score": 15,
@@ -1030,9 +766,9 @@
   {
     "score": 15,
     "action": "SKIP",
-    "title": "Head of Utilities & Power Generation",
-    "company": "Qatar Fertiliser Company",
-    "location": "Mesaieed - Qatar",
+    "title": "Commercial Manager",
+    "company": "Kanz",
+    "location": "Eastern Province - Saudi Arabia",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [],
@@ -1046,342 +782,19 @@
       "Education match not confirmed",
       "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/head-of-utilities-power-generation-jobs-in-qatar-in-qatar-fertilizer-company-10-to-16-years-n-cd-38465-jid-161126000189",
+    "url": "https://www.naukrigulf.com/commercial-manager-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-kanz-10-to-13-years-n-cd-10050787-jid-021226500227",
     "original_job": {
-      "jobId": "e113073d92d617fcefb71bea462c441d213eb48338ba9590d63325c880540813",
-      "jobKey": "161126000189",
-      "title": "Head of Utilities & Power Generation",
-      "company": "Qatar Fertiliser Company",
-      "companyId": "38465",
-      "location": "Mesaieed - Qatar",
+      "jobId": "712d5bce8301638134d78ac0e507f70e9b8d4c8faa96cb2d9970bb3648eee387",
+      "jobKey": "021226500227",
+      "title": "Commercial Manager",
+      "company": "Kanz",
+      "companyId": "10050787",
+      "location": "Eastern Province - Saudi Arabia",
       "experienceMin": 10,
-      "experienceMax": 16,
-      "url": "https://www.naukrigulf.com/head-of-utilities-power-generation-jobs-in-qatar-in-qatar-fertilizer-company-10-to-16-years-n-cd-38465-jid-161126000189",
-      "portalUrl": "https://www.naukrigulf.com/head-of-utilities-power-generation-jobs-in-qatar-in-qatar-fertilizer-company-10-to-16-years-n-cd-38465-jid-161126000189",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Head of Construction",
-    "company": "Qatar Fertiliser Company",
-    "location": "Mesaieed - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/head-of-construction-jobs-in-qatar-in-qatar-fertilizer-company-10-to-16-years-n-cd-38465-jid-161126000175",
-    "original_job": {
-      "jobId": "c723d21157ca439cf6d12381ea121ec075210324825b8dbf1594cecf5d5acad4",
-      "jobKey": "161126000175",
-      "title": "Head of Construction",
-      "company": "Qatar Fertiliser Company",
-      "companyId": "38465",
-      "location": "Mesaieed - Qatar",
-      "experienceMin": 10,
-      "experienceMax": 16,
-      "url": "https://www.naukrigulf.com/head-of-construction-jobs-in-qatar-in-qatar-fertilizer-company-10-to-16-years-n-cd-38465-jid-161126000175",
-      "portalUrl": "https://www.naukrigulf.com/head-of-construction-jobs-in-qatar-in-qatar-fertilizer-company-10-to-16-years-n-cd-38465-jid-161126000175",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "General Services & Administrative Support",
-    "company": "Eni",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/general-services-administrative-support-jobs-in-doha-qatar-in-eni-1-to-6-years-n-cd-10050428-jid-071226500647",
-    "original_job": {
-      "jobId": "1dc1b0d80e12e4eea52f2afdc44d13c7f1ffc250a31ad32460e6c3cad7a584b5",
-      "jobKey": "071226500647",
-      "title": "General Services & Administrative Support",
-      "company": "Eni",
-      "companyId": "10050428",
-      "location": "Doha - Qatar",
-      "experienceMin": 1,
-      "experienceMax": 6,
-      "url": "https://www.naukrigulf.com/general-services-administrative-support-jobs-in-doha-qatar-in-eni-1-to-6-years-n-cd-10050428-jid-071226500647",
-      "portalUrl": "https://www.naukrigulf.com/general-services-administrative-support-jobs-in-doha-qatar-in-eni-1-to-6-years-n-cd-10050428-jid-071226500647",
-      "postedAt": "2026-12-07T08:47:38.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "NEW"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Project Manager – Shutdown (Refinery TA)",
-    "company": "GALFAR ALMISNAD  & ENGINEERIENG-I",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/project-manager-shutdown-jobs-in-doha-qatar-in-galfar-almisnad-engineerieng-i-20-to-30plus-years-n-cd-302441-jid-111026000054",
-    "original_job": {
-      "jobId": "bcf60e05ad5715538b6a733ef68de4ef532261f1c10b17b2a02a24c4672bfc59",
-      "jobKey": "111026000054",
-      "title": "Project Manager – Shutdown (Refinery TA)",
-      "company": "GALFAR ALMISNAD  & ENGINEERIENG-I",
-      "companyId": "302441",
-      "location": "Doha - Qatar",
-      "experienceMax": 20,
-      "url": "https://www.naukrigulf.com/project-manager-shutdown-jobs-in-doha-qatar-in-galfar-almisnad-engineerieng-i-20-to-30plus-years-n-cd-302441-jid-111026000054",
-      "portalUrl": "https://www.naukrigulf.com/project-manager-shutdown-jobs-in-doha-qatar-in-galfar-almisnad-engineerieng-i-20-to-30plus-years-n-cd-302441-jid-111026000054",
-      "postedAt": "2026-10-11T04:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Assistant Manager – Industrial Cleaning Services ",
-    "company": "Confidential Company",
-    "location": "Al Khor - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/assistant-manager-industrial-cleaning-services-jobs-in-al-khor-qatar-in-confidential-6-to-8-years-n-jid-021126000111",
-    "original_job": {
-      "jobId": "73bd3f543308dc8764127678cee3c05740aeaf99abd65d00db1de6b4189c5f50",
-      "jobKey": "021126000111",
-      "title": "Assistant Manager – Industrial Cleaning Services ",
-      "company": "Confidential Company",
-      "companyId": "240631",
-      "location": "Al Khor - Qatar",
-      "experienceMin": 6,
-      "experienceMax": 8,
-      "url": "https://www.naukrigulf.com/assistant-manager-industrial-cleaning-services-jobs-in-al-khor-qatar-in-confidential-6-to-8-years-n-jid-021126000111",
-      "portalUrl": "https://www.naukrigulf.com/assistant-manager-industrial-cleaning-services-jobs-in-al-khor-qatar-in-confidential-6-to-8-years-n-jid-021126000111",
-      "postedAt": "2026-11-02T07:44:20.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Control Room Senior Engineer - Requisition for Power Plant",
-    "company": "B2C Solutions WLL",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/control-room-senior-engineer-requisition-for-power-plant-jobs-in-doha-qatar-in-b2c-solutions-wll-8-to-12-years-n-cd-104664-jid-301026000108",
-    "original_job": {
-      "jobId": "c762913c91abce0a0b7f8c0024abd9cfbad1dd9c4878e310bd140c400628dd38",
-      "jobKey": "301026000108",
-      "title": "Control Room Senior Engineer - Requisition for Power Plant",
-      "company": "B2C Solutions WLL",
-      "companyId": "104664",
-      "location": "Doha - Qatar",
-      "experienceMin": 8,
-      "experienceMax": 12,
-      "url": "https://www.naukrigulf.com/control-room-senior-engineer-requisition-for-power-plant-jobs-in-doha-qatar-in-b2c-solutions-wll-8-to-12-years-n-cd-104664-jid-301026000108",
-      "portalUrl": "https://www.naukrigulf.com/control-room-senior-engineer-requisition-for-power-plant-jobs-in-doha-qatar-in-b2c-solutions-wll-8-to-12-years-n-cd-104664-jid-301026000108",
-      "postedAt": "2026-10-30T04:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Sr. Process Safety Engineer",
-    "company": "QatarEnergy",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/sr-process-safety-engineer-jobs-in-doha-qatar-in-qatarenergy-10-to-15-years-n-cd-10050428-jid-041226500212",
-    "original_job": {
-      "jobId": "267b64b6a9defa76cbe9c952968a596db79bd0c39bc3fdbd87201a7d5139d4a3",
-      "jobKey": "041226500212",
-      "title": "Sr. Process Safety Engineer",
-      "company": "QatarEnergy",
-      "companyId": "10050428",
-      "location": "Doha - Qatar",
-      "experienceMin": 10,
-      "experienceMax": 15,
-      "url": "https://www.naukrigulf.com/sr-process-safety-engineer-jobs-in-doha-qatar-in-qatarenergy-10-to-15-years-n-cd-10050428-jid-041226500212",
-      "portalUrl": "https://www.naukrigulf.com/sr-process-safety-engineer-jobs-in-doha-qatar-in-qatarenergy-10-to-15-years-n-cd-10050428-jid-041226500212",
-      "postedAt": "2026-12-04T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Operations Supervisor (Refining TF)",
-    "company": "QatarEnergy",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/operations-supervisor-jobs-in-doha-qatar-in-qatarenergy-8-to-10-years-n-cd-10050428-jid-011226500206",
-    "original_job": {
-      "jobId": "a3a18401b6d68526321f6f6890a1c2301cf13abfa8e0f024a8c202927aee1627",
-      "jobKey": "011226500206",
-      "title": "Operations Supervisor (Refining TF)",
-      "company": "QatarEnergy",
-      "companyId": "10050428",
-      "location": "Doha - Qatar",
-      "experienceMin": 8,
-      "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/operations-supervisor-jobs-in-doha-qatar-in-qatarenergy-8-to-10-years-n-cd-10050428-jid-011226500206",
-      "portalUrl": "https://www.naukrigulf.com/operations-supervisor-jobs-in-doha-qatar-in-qatarenergy-8-to-10-years-n-cd-10050428-jid-011226500206",
-      "postedAt": "2026-12-01T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Operations Supervisor",
-    "company": "QatarEnergy",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/operations-supervisor-jobs-in-doha-qatar-in-qatarenergy-8-to-10-years-n-cd-10050428-jid-301126500291",
-    "original_job": {
-      "jobId": "74c73f1d8ae8d3053aa4f54d19e626a62d1eb685937b7d2077a98e176ce99d54",
-      "jobKey": "301126500291",
-      "title": "Operations Supervisor",
-      "company": "QatarEnergy",
-      "companyId": "10050428",
-      "location": "Doha - Qatar",
-      "experienceMin": 8,
-      "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/operations-supervisor-jobs-in-doha-qatar-in-qatarenergy-8-to-10-years-n-cd-10050428-jid-301126500291",
-      "portalUrl": "https://www.naukrigulf.com/operations-supervisor-jobs-in-doha-qatar-in-qatarenergy-8-to-10-years-n-cd-10050428-jid-301126500291",
-      "postedAt": "2026-11-30T06:57:48.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Head of Integrity Excellence & Technology",
-    "company": "Client of Brunel",
-    "location": "Doha - Qatar",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/head-of-integrity-excellence-technology-jobs-in-doha-qatar-in-client-of-brunel-10-to-15-years-n-cd-10050613-jid-231126500792",
-    "original_job": {
-      "jobId": "e0111cc50d7866dc601382af655303dd634bc2c4467c81421d446ccb86fa8849",
-      "jobKey": "231126500792",
-      "title": "Head of Integrity Excellence & Technology",
-      "company": "Client of Brunel",
-      "companyId": "10050613",
-      "location": "Doha - Qatar",
-      "experienceMin": 10,
-      "experienceMax": 15,
-      "url": "https://www.naukrigulf.com/head-of-integrity-excellence-technology-jobs-in-doha-qatar-in-client-of-brunel-10-to-15-years-n-cd-10050613-jid-231126500792",
-      "portalUrl": "https://www.naukrigulf.com/head-of-integrity-excellence-technology-jobs-in-doha-qatar-in-client-of-brunel-10-to-15-years-n-cd-10050613-jid-231126500792",
-      "postedAt": "2026-11-23T05:00:00.000Z",
+      "experienceMax": 13,
+      "url": "https://www.naukrigulf.com/commercial-manager-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-kanz-10-to-13-years-n-cd-10050787-jid-021226500227",
+      "portalUrl": "https://www.naukrigulf.com/commercial-manager-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-kanz-10-to-13-years-n-cd-10050787-jid-021226500227",
+      "postedAt": "2026-12-02T06:37:29.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
@@ -1427,7 +840,7 @@
     "action": "SKIP",
     "title": "Project Management",
     "company": "EMI",
-    "location": "Riyadh , Dammam , Dammam/Khobar/Eastern Province - Saudi Arabia",
+    "location": "Riyadh , Dammam , Jeddah - Saudi Arabia",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [],
@@ -1448,7 +861,7 @@
       "title": "Project Management",
       "company": "EMI",
       "companyId": "384790",
-      "location": "Riyadh , Dammam , Dammam/Khobar/Eastern Province - Saudi Arabia",
+      "location": "Riyadh , Dammam , Jeddah - Saudi Arabia",
       "experienceMin": 15,
       "experienceMax": 17,
       "url": "https://www.naukrigulf.com/project-management-jobs-in-riyadh-saudi-arabia-in-emi-15-to-17-years-n-cd-384790-jid-071226000279",
@@ -1456,7 +869,7 @@
       "postedAt": "2026-12-07T11:02:57.000Z",
       "source": "naukrigulf.com"
     },
-    "history_status": "NEW"
+    "history_status": "UPDATED"
   },
   {
     "score": 15,
@@ -1634,6 +1047,294 @@
       "url": "https://www.naukrigulf.com/lube-plant-manager-jobs-in-manama-bahrain-in-client-of-intermanagement-manpower-services-limited-15-to-20-years-n-cd-10051028-jid-121126500340",
       "portalUrl": "https://www.naukrigulf.com/lube-plant-manager-jobs-in-manama-bahrain-in-client-of-intermanagement-manpower-services-limited-15-to-20-years-n-cd-10051028-jid-121126500340",
       "postedAt": "2026-11-12T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Detergent Chemist I Formulation Specialist ",
+    "company": "Agri Ventures FZE",
+    "location": "Sharjah - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/detergent-chemist-i-formulation-specialist-jobs-in-sharjah-uae-in-agri-ventures-fze-2-to-5-years-n-cd-189657-jid-081226000125",
+    "original_job": {
+      "jobId": "a686572a1f529b7fe8cf73ae08850fbbac03ddd6c24d66179d264973a7158b3b",
+      "jobKey": "081226000125",
+      "title": "Detergent Chemist I Formulation Specialist ",
+      "company": "Agri Ventures FZE",
+      "companyId": "189657",
+      "location": "Sharjah - United Arab Emirates (UAE)",
+      "experienceMin": 2,
+      "experienceMax": 5,
+      "url": "https://www.naukrigulf.com/detergent-chemist-i-formulation-specialist-jobs-in-sharjah-uae-in-agri-ventures-fze-2-to-5-years-n-cd-189657-jid-081226000125",
+      "portalUrl": "https://www.naukrigulf.com/detergent-chemist-i-formulation-specialist-jobs-in-sharjah-uae-in-agri-ventures-fze-2-to-5-years-n-cd-189657-jid-081226000125",
+      "postedAt": "2026-12-08T08:25:40.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "NEW"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Sales Engineer – Water & Wastewater Treatment",
+    "company": "Water Engineering Technologies FZC",
+    "location": "Sharjah - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/sales-engineer-water-wastewater-treatment-jobs-in-sharjah-uae-in-water-engineering-technologies-fzc-3-to-5-years-n-cd-382593-jid-071226000273",
+    "original_job": {
+      "jobId": "a1c802d5467c8b626b4bb442f75c2be3d5ab3eb9ceff1ee14cf78f79c77a3b0a",
+      "jobKey": "071226000273",
+      "title": "Sales Engineer – Water & Wastewater Treatment",
+      "company": "Water Engineering Technologies FZC",
+      "companyId": "382593",
+      "location": "Sharjah - United Arab Emirates (UAE)",
+      "experienceMin": 3,
+      "experienceMax": 5,
+      "url": "https://www.naukrigulf.com/sales-engineer-water-wastewater-treatment-jobs-in-sharjah-uae-in-water-engineering-technologies-fzc-3-to-5-years-n-cd-382593-jid-071226000273",
+      "portalUrl": "https://www.naukrigulf.com/sales-engineer-water-wastewater-treatment-jobs-in-sharjah-uae-in-water-engineering-technologies-fzc-3-to-5-years-n-cd-382593-jid-071226000273",
+      "postedAt": "2026-12-07T09:02:14.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "NEW"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "R&D Manager-Sealants",
+    "company": "Royal Industries",
+    "location": "Sharjah - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/r-d-manager-sealants-jobs-in-sharjah-uae-in-royal-industries-5-to-10-years-p-cd-113921-jid-011226000089",
+    "original_job": {
+      "jobId": "63e2cf54bf5f4ed4ce20980e511cef92a2589dff4f58a748ed9a049f85a41e9e",
+      "jobKey": "011226000089",
+      "title": "R&D Manager-Sealants",
+      "company": "Royal Industries",
+      "companyId": "113921",
+      "location": "Sharjah - United Arab Emirates (UAE)",
+      "experienceMin": 5,
+      "experienceMax": 10,
+      "url": "https://www.naukrigulf.com/r-d-manager-sealants-jobs-in-sharjah-uae-in-royal-industries-5-to-10-years-p-cd-113921-jid-011226000089",
+      "portalUrl": "https://www.naukrigulf.com/r-d-manager-sealants-jobs-in-sharjah-uae-in-royal-industries-5-to-10-years-p-cd-113921-jid-011226000089",
+      "postedAt": "2026-12-01T08:19:39.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Gold Refinery Operator (aqua regia)",
+    "company": "Phoenix Precious Metals",
+    "location": "Sharjah - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/gold-refinery-operator-jobs-in-sharjah-uae-in-phoenix-precious-metals-3-to-8-years-n-cd-384084-jid-261126000236",
+    "original_job": {
+      "jobId": "f16831c58bb8e7a868a789e5114f0f730b51329da5f0f74e537bb00e3e96dfcd",
+      "jobKey": "261126000236",
+      "title": "Gold Refinery Operator (aqua regia)",
+      "company": "Phoenix Precious Metals",
+      "companyId": "384084",
+      "location": "Sharjah - United Arab Emirates (UAE)",
+      "experienceMin": 3,
+      "experienceMax": 8,
+      "url": "https://www.naukrigulf.com/gold-refinery-operator-jobs-in-sharjah-uae-in-phoenix-precious-metals-3-to-8-years-n-cd-384084-jid-261126000236",
+      "portalUrl": "https://www.naukrigulf.com/gold-refinery-operator-jobs-in-sharjah-uae-in-phoenix-precious-metals-3-to-8-years-n-cd-384084-jid-261126000236",
+      "postedAt": "2026-11-26T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Project Manager (3 months Contract)",
+    "company": "Gerab National Enterprises LLC",
+    "location": "Abu Dhabi , Dubai - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/project-manager-jobs-in-abu-dhabi-uae-in-gerab-national-enterprises-llc-8-to-12-years-n-cd-51873-jid-171126000214",
+    "original_job": {
+      "jobId": "8eb3474ebb561b8960fd66d559dcadd13b9dc887d23de9f055ff0efbb24b8a26",
+      "jobKey": "171126000214",
+      "title": "Project Manager (3 months Contract)",
+      "company": "Gerab National Enterprises LLC",
+      "companyId": "51873",
+      "location": "Abu Dhabi , Dubai - United Arab Emirates (UAE)",
+      "experienceMin": 8,
+      "experienceMax": 12,
+      "url": "https://www.naukrigulf.com/project-manager-jobs-in-abu-dhabi-uae-in-gerab-national-enterprises-llc-8-to-12-years-n-cd-51873-jid-171126000214",
+      "portalUrl": "https://www.naukrigulf.com/project-manager-jobs-in-abu-dhabi-uae-in-gerab-national-enterprises-llc-8-to-12-years-n-cd-51873-jid-171126000214",
+      "postedAt": "2026-11-17T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Chemical Sales Executive",
+    "company": "Top core",
+    "location": "Dubai , Abu Dhabi - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/chemical-sales-executive-jobs-in-dubai-uae-in-top-core-2-to-5-years-n-cd-383046-jid-151126000009",
+    "original_job": {
+      "jobId": "2fd4a95c2fb1dc243244b2c2899eb03e3efcab3b45559e6cdf997f2daea411be",
+      "jobKey": "151126000009",
+      "title": "Chemical Sales Executive",
+      "company": "Top core",
+      "companyId": "383046",
+      "location": "Dubai , Abu Dhabi - United Arab Emirates (UAE)",
+      "experienceMin": 2,
+      "experienceMax": 5,
+      "url": "https://www.naukrigulf.com/chemical-sales-executive-jobs-in-dubai-uae-in-top-core-2-to-5-years-n-cd-383046-jid-151126000009",
+      "portalUrl": "https://www.naukrigulf.com/chemical-sales-executive-jobs-in-dubai-uae-in-top-core-2-to-5-years-n-cd-383046-jid-151126000009",
+      "postedAt": "2026-11-15T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "PERFUMER",
+    "company": "SUPER OUD PERFUMES LLC SPC",
+    "location": "Abu Dhabi - United Arab Emirates (UAE)",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/perfumer-jobs-in-abu-dhabi-uae-in-super-oud-perfumes-llc-spc-3-to-5-years-n-cd-383656-jid-221126000089",
+    "original_job": {
+      "jobId": "a6e4dd02f8b54d71ff6d8e48519b9a84322ebb8856548f2f6c6887b9bedb8d75",
+      "jobKey": "221126000089",
+      "title": "PERFUMER",
+      "company": "SUPER OUD PERFUMES LLC SPC",
+      "companyId": "383656",
+      "location": "Abu Dhabi - United Arab Emirates (UAE)",
+      "experienceMin": 3,
+      "experienceMax": 5,
+      "url": "https://www.naukrigulf.com/perfumer-jobs-in-abu-dhabi-uae-in-super-oud-perfumes-llc-spc-3-to-5-years-n-cd-383656-jid-221126000089",
+      "portalUrl": "https://www.naukrigulf.com/perfumer-jobs-in-abu-dhabi-uae-in-super-oud-perfumes-llc-spc-3-to-5-years-n-cd-383656-jid-221126000089",
+      "postedAt": "2026-11-22T16:22:09.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "NEW"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Environmental Engineer",
+    "company": "Archirodon Construction (Overseas) Company limited",
+    "location": "Al Kuwait - Kuwait",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/environmental-engineer-jobs-in-al-kuwait-kuwait-in-archirodon-construction-company-limited-5-to-10-years-m-cd-186403-jid-010926000431",
+    "original_job": {
+      "jobId": "bbd71988edf478f416ebb7a158daec1aaa578c6a9175e907755d4b3049562c6e",
+      "jobKey": "010926000431",
+      "title": "Environmental Engineer",
+      "company": "Archirodon Construction (Overseas) Company limited",
+      "companyId": "186403",
+      "location": "Al Kuwait - Kuwait",
+      "experienceMin": 5,
+      "experienceMax": 10,
+      "url": "https://www.naukrigulf.com/environmental-engineer-jobs-in-al-kuwait-kuwait-in-archirodon-construction-company-limited-5-to-10-years-m-cd-186403-jid-010926000431",
+      "portalUrl": "https://www.naukrigulf.com/environmental-engineer-jobs-in-al-kuwait-kuwait-in-archirodon-construction-company-limited-5-to-10-years-m-cd-186403-jid-010926000431",
+      "postedAt": "2026-10-30T04:00:00.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
