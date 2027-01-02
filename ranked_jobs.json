@@ -121,42 +121,42 @@
     "history_status": "SEEN"
   },
   {
-    "score": 45,
-    "action": "LOW PRIORITY",
-    "title": "Cold End Production Line Process Engineer",
-    "company": "Emirates Float Glass LLC",
-    "location": "Abu Dhabi - United Arab Emirates",
+    "score": 60,
+    "action": "REVIEW",
+    "title": "Chemical Engineer",
+    "company": "SAUDI ARABIAN RESOURCES COMPANY",
+    "location": "Riyadh - Saudi Arabia",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [
-      "process engineer"
+      "chemical engineer"
     ],
-    "education_match": [],
-    "skills_match": [
-      "production"
+    "education_match": [
+      "chemical engineer"
     ],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "skills_match": [],
+    "action_reason": "Review full description before applying.",
     "reasons": [
       "Target role matches",
-      "1 matching skills"
+      "Chemical / petrochemical education matches"
     ],
     "concerns": [
       "Experience not confirmed",
-      "Education match not confirmed"
+      "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/cold-end-production-line-process-engineer-jobs-in-abu-dhabi-uae-in-emirates-float-glass-llc-7-to-10-years-n-cd-10004834-jid-091226501527",
+    "url": "https://www.naukrigulf.com/chemical-engineer-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-5-to-10-years-n-cd-40005902-jid-210926500891",
     "original_job": {
-      "jobId": "25d95cbf574100717afce16a4891340ea1fdea7a854d627c1b11d25e3c461520",
-      "jobKey": "091226501527",
-      "title": "Cold End Production Line Process Engineer",
-      "company": "Emirates Float Glass LLC",
-      "companyId": "10004834",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "experienceMin": 7,
+      "jobId": "58d8d889195dd98b5f29089e9f4c448027078403e42e11a5a6b5a2ed0c38f57f",
+      "jobKey": "210926500891",
+      "title": "Chemical Engineer",
+      "company": "SAUDI ARABIAN RESOURCES COMPANY",
+      "companyId": "40005902",
+      "location": "Riyadh - Saudi Arabia",
+      "experienceMin": 5,
       "experienceMax": 10,
-      "url": "https://www.naukrigulf.com/cold-end-production-line-process-engineer-jobs-in-abu-dhabi-uae-in-emirates-float-glass-llc-7-to-10-years-n-cd-10004834-jid-091226501527",
-      "portalUrl": "https://www.naukrigulf.com/cold-end-production-line-process-engineer-jobs-in-abu-dhabi-uae-in-emirates-float-glass-llc-7-to-10-years-n-cd-10004834-jid-091226501527",
-      "postedAt": "2026-12-09T05:00:00.000Z",
+      "url": "https://www.naukrigulf.com/chemical-engineer-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-5-to-10-years-n-cd-40005902-jid-210926500891",
+      "portalUrl": "https://www.naukrigulf.com/chemical-engineer-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-5-to-10-years-n-cd-40005902-jid-210926500891",
+      "postedAt": "2026-09-21T09:51:43.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
@@ -203,6 +203,88 @@
     "history_status": "SEEN"
   },
   {
+    "score": 45,
+    "action": "LOW PRIORITY",
+    "title": "Oil Production Engineer",
+    "company": "Saudi Aramco (ASC)",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [
+      "production engineer"
+    ],
+    "education_match": [],
+    "skills_match": [
+      "production"
+    ],
+    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "reasons": [
+      "Target role matches",
+      "1 matching skills"
+    ],
+    "concerns": [
+      "Experience not confirmed",
+      "Education match not confirmed"
+    ],
+    "url": "https://www.naukrigulf.com/oil-production-engineer-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-10-to-15-years-n-cd-10050428-jid-311226500152",
+    "original_job": {
+      "jobId": "1fdf38ace4204c0966bf4de5c2270f3cb6d524e24bca11426e087b61737a594f",
+      "jobKey": "311226500152",
+      "title": "Oil Production Engineer",
+      "company": "Saudi Aramco (ASC)",
+      "companyId": "10050428",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "experienceMin": 10,
+      "experienceMax": 15,
+      "url": "https://www.naukrigulf.com/oil-production-engineer-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-10-to-15-years-n-cd-10050428-jid-311226500152",
+      "portalUrl": "https://www.naukrigulf.com/oil-production-engineer-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-10-to-15-years-n-cd-10050428-jid-311226500152",
+      "postedAt": "2026-12-31T06:40:12.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "NEW"
+  },
+  {
+    "score": 45,
+    "action": "LOW PRIORITY",
+    "title": "Cold End Production Line Process Engineer",
+    "company": "Emirates Float Glass LLC",
+    "location": "Abu Dhabi - United Arab Emirates",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [
+      "process engineer"
+    ],
+    "education_match": [],
+    "skills_match": [
+      "production"
+    ],
+    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "reasons": [
+      "Target role matches",
+      "1 matching skills"
+    ],
+    "concerns": [
+      "Experience not confirmed",
+      "Education match not confirmed"
+    ],
+    "url": "https://www.naukrigulf.com/cold-end-production-line-process-engineer-jobs-in-abu-dhabi-uae-in-emirates-float-glass-llc-7-to-10-years-n-cd-10004834-jid-091226501527",
+    "original_job": {
+      "jobId": "25d95cbf574100717afce16a4891340ea1fdea7a854d627c1b11d25e3c461520",
+      "jobKey": "091226501527",
+      "title": "Cold End Production Line Process Engineer",
+      "company": "Emirates Float Glass LLC",
+      "companyId": "10004834",
+      "location": "Abu Dhabi - United Arab Emirates",
+      "experienceMin": 7,
+      "experienceMax": 10,
+      "url": "https://www.naukrigulf.com/cold-end-production-line-process-engineer-jobs-in-abu-dhabi-uae-in-emirates-float-glass-llc-7-to-10-years-n-cd-10004834-jid-091226501527",
+      "portalUrl": "https://www.naukrigulf.com/cold-end-production-line-process-engineer-jobs-in-abu-dhabi-uae-in-emirates-float-glass-llc-7-to-10-years-n-cd-10004834-jid-091226501527",
+      "postedAt": "2026-12-09T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
     "score": 40,
     "action": "LOW PRIORITY",
     "title": "Senior Process Engineer",
@@ -237,6 +319,45 @@
       "url": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-al-kuwait-kuwait-in-voyants-solutions-20-to-30-years-n-cd-20010126-jid-111226500076",
       "portalUrl": "https://www.naukrigulf.com/senior-process-engineer-jobs-in-al-kuwait-kuwait-in-voyants-solutions-20-to-30-years-n-cd-20010126-jid-111226500076",
       "postedAt": "2026-12-11T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 40,
+    "action": "LOW PRIORITY",
+    "title": "Process Engineer - Thermal Cracking",
+    "company": "Saudi Aramco (ASC)",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [
+      "process engineer"
+    ],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "reasons": [
+      "Target role matches"
+    ],
+    "concerns": [
+      "Experience not confirmed",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/process-engineer-thermal-cracking-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-15-to-30-years-n-cd-10050428-jid-251226500181",
+    "original_job": {
+      "jobId": "da68104b071e6fca1d1f2b7d9c8466eef068be505fa04e825488c38dd28db872",
+      "jobKey": "251226500181",
+      "title": "Process Engineer - Thermal Cracking",
+      "company": "Saudi Aramco (ASC)",
+      "companyId": "10050428",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "experienceMin": 15,
+      "experienceMax": 30,
+      "url": "https://www.naukrigulf.com/process-engineer-thermal-cracking-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-15-to-30-years-n-cd-10050428-jid-251226500181",
+      "portalUrl": "https://www.naukrigulf.com/process-engineer-thermal-cracking-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-15-to-30-years-n-cd-10050428-jid-251226500181",
+      "postedAt": "2026-12-25T06:48:27.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
@@ -354,45 +475,6 @@
       "url": "https://www.naukrigulf.com/senior-process-engineer-operations-and-maintenance-jobs-in-sharjah-uae-in-wood-5-to-10-years-n-cd-10000245-jid-061026500648",
       "portalUrl": "https://www.naukrigulf.com/senior-process-engineer-operations-and-maintenance-jobs-in-sharjah-uae-in-wood-5-to-10-years-n-cd-10000245-jid-061026500648",
       "postedAt": "2026-10-06T09:24:43.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 40,
-    "action": "LOW PRIORITY",
-    "title": "PMC Senior Process Engineer",
-    "company": "Wood",
-    "location": "Abu Dhabi - United Arab Emirates",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [
-      "process engineer"
-    ],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
-    "reasons": [
-      "Target role matches"
-    ],
-    "concerns": [
-      "Experience not confirmed",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/pmc-senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-30-years-n-cd-10000245-jid-261126500380",
-    "original_job": {
-      "jobId": "28de7ad2ea94bf773e54e1fba4dd9cde69c781d865cd2c3ce72c84f37394d42f",
-      "jobKey": "261126500380",
-      "title": "PMC Senior Process Engineer",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "experienceMin": 15,
-      "experienceMax": 30,
-      "url": "https://www.naukrigulf.com/pmc-senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-30-years-n-cd-10000245-jid-261126500380",
-      "portalUrl": "https://www.naukrigulf.com/pmc-senior-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-30-years-n-cd-10000245-jid-261126500380",
-      "postedAt": "2026-11-26T05:00:00.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
@@ -554,6 +636,45 @@
     "history_status": "SEEN"
   },
   {
+    "score": 40,
+    "action": "LOW PRIORITY",
+    "title": "Lead Process Engineer",
+    "company": "Wood",
+    "location": "Abu Dhabi - United Arab Emirates",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [
+      "process engineer"
+    ],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Low priority. Apply only if stronger jobs are unavailable.",
+    "reasons": [
+      "Target role matches"
+    ],
+    "concerns": [
+      "Experience not confirmed",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/lead-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-20-years-n-cd-10000245-jid-101126502586",
+    "original_job": {
+      "jobId": "c454c088e30def3cea9a461a5b673691d0973ede0151e8b31fd7e8544926e51e",
+      "jobKey": "101126502586",
+      "title": "Lead Process Engineer",
+      "company": "Wood",
+      "companyId": "10000245",
+      "location": "Abu Dhabi - United Arab Emirates",
+      "experienceMin": 15,
+      "experienceMax": 20,
+      "url": "https://www.naukrigulf.com/lead-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-20-years-n-cd-10000245-jid-101126502586",
+      "portalUrl": "https://www.naukrigulf.com/lead-process-engineer-jobs-in-abu-dhabi-uae-in-wood-15-to-20-years-n-cd-10000245-jid-101126502586",
+      "postedAt": "2026-11-10T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
     "score": 35,
     "action": "LOW PRIORITY",
     "title": "Postdoc Researcher Green Hydrogen & Electrochemistry",
@@ -665,7 +786,7 @@
       "postedAt": "2026-12-31T07:38:57.000Z",
       "source": "naukrigulf.com"
     },
-    "history_status": "NEW"
+    "history_status": "SEEN"
   },
   {
     "score": 15,
@@ -701,7 +822,7 @@
       "postedAt": "2026-12-31T14:35:29.000Z",
       "source": "naukrigulf.com"
     },
-    "history_status": "NEW"
+    "history_status": "SEEN"
   },
   {
     "score": 15,
@@ -814,42 +935,6 @@
   {
     "score": 15,
     "action": "SKIP",
-    "title": "Marketing Communications Specialist / Lead",
-    "company": "Confidential Company",
-    "location": "Dubai - United Arab Emirates (UAE)",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/marketing-communications-specialist-lead-jobs-in-dubai-uae-in-confidential-5-to-8-years-n-jid-181226000008",
-    "original_job": {
-      "jobId": "2155537794d40578fc42384700acc6f119e689760a37ca623c1c49376b235f8b",
-      "jobKey": "181226000008",
-      "title": "Marketing Communications Specialist / Lead",
-      "company": "Confidential Company",
-      "companyId": "221526",
-      "location": "Dubai - United Arab Emirates (UAE)",
-      "experienceMin": 5,
-      "experienceMax": 8,
-      "url": "https://www.naukrigulf.com/marketing-communications-specialist-lead-jobs-in-dubai-uae-in-confidential-5-to-8-years-n-jid-181226000008",
-      "portalUrl": "https://www.naukrigulf.com/marketing-communications-specialist-lead-jobs-in-dubai-uae-in-confidential-5-to-8-years-n-jid-181226000008",
-      "postedAt": "2026-12-18T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
     "title": "Powder Coating Supervisor",
     "company": "Confidential Company",
     "location": "Ajman - United Arab Emirates (UAE)",
@@ -886,9 +971,9 @@
   {
     "score": 15,
     "action": "SKIP",
-    "title": "Plant Manager",
-    "company": "Confidential Company",
-    "location": "Bahrain - Bahrain",
+    "title": "Environmental Engineer",
+    "company": "Jawaid Mirza Technical Services Co. L.L.C.",
+    "location": "Dubai - United Arab Emirates (UAE)",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [],
@@ -902,55 +987,19 @@
       "Education match not confirmed",
       "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/plant-manager-jobs-in-bahrain-in-confidential-10-to-15-years-n-jid-261126000293",
+    "url": "https://www.naukrigulf.com/environmental-engineer-jobs-in-dubai-uae-in-jawaid-mirza-technical-services-co-l-l-c-5-to-10-years-n-cd-385634-jid-131226000084",
     "original_job": {
-      "jobId": "1546567d5320444af8af400840be83dce401d7cb3e823104648337cc21ad9520",
-      "jobKey": "261126000293",
-      "title": "Plant Manager",
-      "company": "Confidential Company",
-      "companyId": "24159",
-      "location": "Bahrain - Bahrain",
-      "experienceMin": 10,
-      "experienceMax": 15,
-      "url": "https://www.naukrigulf.com/plant-manager-jobs-in-bahrain-in-confidential-10-to-15-years-n-jid-261126000293",
-      "portalUrl": "https://www.naukrigulf.com/plant-manager-jobs-in-bahrain-in-confidential-10-to-15-years-n-jid-261126000293",
-      "postedAt": "2026-11-26T05:00:00.000Z",
-      "source": "naukrigulf.com"
-    },
-    "history_status": "SEEN"
-  },
-  {
-    "score": 15,
-    "action": "SKIP",
-    "title": "Lube Plant Manager",
-    "company": "Client of InterManagement Manpower Services Limited",
-    "location": "Manama - Bahrain",
-    "experience": "Not specified",
-    "experience_fit": "UNKNOWN",
-    "role_match": [],
-    "education_match": [],
-    "skills_match": [],
-    "action_reason": "Skip. Weak match for your profile.",
-    "reasons": [],
-    "concerns": [
-      "Experience not confirmed",
-      "Target role not clearly matched",
-      "Education match not confirmed",
-      "Relevant skills not found"
-    ],
-    "url": "https://www.naukrigulf.com/lube-plant-manager-jobs-in-manama-bahrain-in-client-of-intermanagement-manpower-services-limited-15-to-20-years-n-cd-10051028-jid-121126500340",
-    "original_job": {
-      "jobId": "549d52f2b979a5a66e42da18570706f4ce13ce1da7255a1d5f8b933d8aa716a8",
-      "jobKey": "121126500340",
-      "title": "Lube Plant Manager",
-      "company": "Client of InterManagement Manpower Services Limited",
-      "companyId": "10051028",
-      "location": "Manama - Bahrain",
-      "experienceMin": 15,
-      "experienceMax": 20,
-      "url": "https://www.naukrigulf.com/lube-plant-manager-jobs-in-manama-bahrain-in-client-of-intermanagement-manpower-services-limited-15-to-20-years-n-cd-10051028-jid-121126500340",
-      "portalUrl": "https://www.naukrigulf.com/lube-plant-manager-jobs-in-manama-bahrain-in-client-of-intermanagement-manpower-services-limited-15-to-20-years-n-cd-10051028-jid-121126500340",
-      "postedAt": "2026-11-12T05:00:00.000Z",
+      "jobId": "7081b0ee4fbfab29838741d75d94bbe44a019188c486900f89689fc48a9bae19",
+      "jobKey": "131226000084",
+      "title": "Environmental Engineer",
+      "company": "Jawaid Mirza Technical Services Co. L.L.C.",
+      "companyId": "385634",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "experienceMin": 5,
+      "experienceMax": 10,
+      "url": "https://www.naukrigulf.com/environmental-engineer-jobs-in-dubai-uae-in-jawaid-mirza-technical-services-co-l-l-c-5-to-10-years-n-cd-385634-jid-131226000084",
+      "portalUrl": "https://www.naukrigulf.com/environmental-engineer-jobs-in-dubai-uae-in-jawaid-mirza-technical-services-co-l-l-c-5-to-10-years-n-cd-385634-jid-131226000084",
+      "postedAt": "2026-12-13T05:00:00.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
@@ -1210,9 +1259,9 @@
   {
     "score": 15,
     "action": "SKIP",
-    "title": "Senior Process Safety Engineer",
-    "company": "Wood",
-    "location": "Oman - Oman",
+    "title": "Lead Engineer Process MAF",
+    "company": "Oman Refinery",
+    "location": "Muscat - Oman",
     "experience": "Not specified",
     "experience_fit": "UNKNOWN",
     "role_match": [],
@@ -1226,19 +1275,271 @@
       "Education match not confirmed",
       "Relevant skills not found"
     ],
-    "url": "https://www.naukrigulf.com/senior-process-safety-engineer-jobs-in-oman-in-wood-15-to-20-years-n-cd-10000245-jid-010726501469",
+    "url": "https://www.naukrigulf.com/lead-engineer-process-maf-jobs-in-muscat-oman-in-oman-refinery-5-to-10-years-n-cd-10004389-jid-291026501237",
     "original_job": {
-      "jobId": "0125cfce53ccb90ed5d2f83dab907d5621d918307a1828dbfcc89e8e0fb0d771",
-      "jobKey": "010726501469",
-      "title": "Senior Process Safety Engineer",
-      "company": "Wood",
-      "companyId": "10000245",
-      "location": "Oman - Oman",
+      "jobId": "d3d89a688a9394ba17e84c8046398240a54c0c83f4bcd6fd242e8e616be71eef",
+      "jobKey": "291026501237",
+      "title": "Lead Engineer Process MAF",
+      "company": "Oman Refinery",
+      "companyId": "10004389",
+      "location": "Muscat - Oman",
+      "experienceMin": 5,
+      "experienceMax": 10,
+      "url": "https://www.naukrigulf.com/lead-engineer-process-maf-jobs-in-muscat-oman-in-oman-refinery-5-to-10-years-n-cd-10004389-jid-291026501237",
+      "portalUrl": "https://www.naukrigulf.com/lead-engineer-process-maf-jobs-in-muscat-oman-in-oman-refinery-5-to-10-years-n-cd-10004389-jid-291026501237",
+      "postedAt": "2026-10-29T12:18:10.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Sales Engineer – Construction Chemicals & Waterproofing",
+    "company": "Crystex Solutions",
+    "location": "Jeddah , Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/sales-engineer-construction-chemicals-waterproofing-jobs-in-jeddah-saudi-arabia-in-crystex-solutions-2-to-5-years-n-cd-386488-jid-221226000242",
+    "original_job": {
+      "jobId": "d9ec58d54d70c1b0c3b257728b3c9b0b7d83078db7f50f608705b8f0fe532dbd",
+      "jobKey": "221226000242",
+      "title": "Sales Engineer – Construction Chemicals & Waterproofing",
+      "company": "Crystex Solutions",
+      "companyId": "386488",
+      "location": "Jeddah , Al Madina Al Munawarah - Saudi Arabia",
+      "experienceMin": 2,
+      "experienceMax": 5,
+      "url": "https://www.naukrigulf.com/sales-engineer-construction-chemicals-waterproofing-jobs-in-jeddah-saudi-arabia-in-crystex-solutions-2-to-5-years-n-cd-386488-jid-221226000242",
+      "portalUrl": "https://www.naukrigulf.com/sales-engineer-construction-chemicals-waterproofing-jobs-in-jeddah-saudi-arabia-in-crystex-solutions-2-to-5-years-n-cd-386488-jid-221226000242",
+      "postedAt": "2026-12-23T05:34:06.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "PETROCHECMICAL PLANINING ENGINEER ",
+    "company": "ITL",
+    "location": "Dammam - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/petrochecmical-planining-engineer-jobs-in-dammam-saudi-arabia-in-eram-engineering-1-to-5-years-n-cd-60475-jid-111126000046",
+    "original_job": {
+      "jobId": "91dcfd369de442db2fb967e5840f659ad52d4511b94dc67183cabf0534f81841",
+      "jobKey": "111126000046",
+      "title": "PETROCHECMICAL PLANINING ENGINEER ",
+      "company": "ITL",
+      "companyId": "60475",
+      "location": "Dammam - Saudi Arabia",
+      "experienceMin": 1,
+      "experienceMax": 5,
+      "url": "https://www.naukrigulf.com/petrochecmical-planining-engineer-jobs-in-dammam-saudi-arabia-in-eram-engineering-1-to-5-years-n-cd-60475-jid-111126000046",
+      "portalUrl": "https://www.naukrigulf.com/petrochecmical-planining-engineer-jobs-in-dammam-saudi-arabia-in-eram-engineering-1-to-5-years-n-cd-60475-jid-111126000046",
+      "postedAt": "2026-11-11T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Chemical Cleaning FORMAN",
+    "company": "ITL",
+    "location": "Dammam/Khobar/Eastern Province - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/chemical-cleaning-forman-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-eram-engineering-2-to-6-years-n-cd-60475-jid-121126000211",
+    "original_job": {
+      "jobId": "2186e6c9ecf132ca44f728d13ac1f365498f199742df0ec0c669d699fd326225",
+      "jobKey": "121126000211",
+      "title": "Chemical Cleaning FORMAN",
+      "company": "ITL",
+      "companyId": "60475",
+      "location": "Dammam/Khobar/Eastern Province - Saudi Arabia",
+      "experienceMin": 2,
+      "experienceMax": 6,
+      "url": "https://www.naukrigulf.com/chemical-cleaning-forman-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-eram-engineering-2-to-6-years-n-cd-60475-jid-121126000211",
+      "portalUrl": "https://www.naukrigulf.com/chemical-cleaning-forman-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-eram-engineering-2-to-6-years-n-cd-60475-jid-121126000211",
+      "postedAt": "2026-11-12T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Senior Analyst, Full Potential",
+    "company": "Ma'aden Aluminium Company (MAC)",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/senior-analyst-full-potential-jobs-in-al-madina-al-munawarah-saudi-arabia-in-ma-aden-aluminium-company-5-to-8-years-n-cd-10002084-jid-301226500560",
+    "original_job": {
+      "jobId": "a965a62c040c7d4301a40b1ac2cde550c8c71ce60ebed785e1a7ccae0e84d2a8",
+      "jobKey": "301226500560",
+      "title": "Senior Analyst, Full Potential",
+      "company": "Ma'aden Aluminium Company (MAC)",
+      "companyId": "10002084",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "experienceMin": 5,
+      "experienceMax": 8,
+      "url": "https://www.naukrigulf.com/senior-analyst-full-potential-jobs-in-al-madina-al-munawarah-saudi-arabia-in-ma-aden-aluminium-company-5-to-8-years-n-cd-10002084-jid-301226500560",
+      "portalUrl": "https://www.naukrigulf.com/senior-analyst-full-potential-jobs-in-al-madina-al-munawarah-saudi-arabia-in-ma-aden-aluminium-company-5-to-8-years-n-cd-10002084-jid-301226500560",
+      "postedAt": "2026-12-30T10:04:29.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "NEW"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Technology Consultant",
+    "company": "Saudi Aramco (ASC)",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/technology-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-10-to-15-years-n-cd-10050428-jid-281226500848",
+    "original_job": {
+      "jobId": "212877a7624ca74240bcc6988c9c83ca3668075a11fbd534cc4eabe70eb449b0",
+      "jobKey": "281226500848",
+      "title": "Technology Consultant",
+      "company": "Saudi Aramco (ASC)",
+      "companyId": "10050428",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "experienceMin": 10,
+      "experienceMax": 15,
+      "url": "https://www.naukrigulf.com/technology-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-10-to-15-years-n-cd-10050428-jid-281226500848",
+      "portalUrl": "https://www.naukrigulf.com/technology-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-10-to-15-years-n-cd-10050428-jid-281226500848",
+      "postedAt": "2026-12-28T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "General Manager",
+    "company": "Coefftalent",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/general-manager-jobs-in-al-madina-al-munawarah-saudi-arabia-in-coefftalent-15-to-25-years-n-cd-20010126-jid-231226500200",
+    "original_job": {
+      "jobId": "896a29ff4f78e79979a36ca4e635bf450ebbd1421ecfb486a73a675720a21863",
+      "jobKey": "231226500200",
+      "title": "General Manager",
+      "company": "Coefftalent",
+      "companyId": "20010126",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
       "experienceMin": 15,
-      "experienceMax": 20,
-      "url": "https://www.naukrigulf.com/senior-process-safety-engineer-jobs-in-oman-in-wood-15-to-20-years-n-cd-10000245-jid-010726501469",
-      "portalUrl": "https://www.naukrigulf.com/senior-process-safety-engineer-jobs-in-oman-in-wood-15-to-20-years-n-cd-10000245-jid-010726501469",
-      "postedAt": "2026-07-01T04:00:00.000Z",
+      "experienceMax": 25,
+      "url": "https://www.naukrigulf.com/general-manager-jobs-in-al-madina-al-munawarah-saudi-arabia-in-coefftalent-15-to-25-years-n-cd-20010126-jid-231226500200",
+      "portalUrl": "https://www.naukrigulf.com/general-manager-jobs-in-al-madina-al-munawarah-saudi-arabia-in-coefftalent-15-to-25-years-n-cd-20010126-jid-231226500200",
+      "postedAt": "2026-12-23T05:00:00.000Z",
+      "source": "naukrigulf.com"
+    },
+    "history_status": "SEEN"
+  },
+  {
+    "score": 15,
+    "action": "SKIP",
+    "title": "Associate Solution Consultant",
+    "company": "Aspen Technology",
+    "location": "Al Madina Al Munawarah - Saudi Arabia",
+    "experience": "Not specified",
+    "experience_fit": "UNKNOWN",
+    "role_match": [],
+    "education_match": [],
+    "skills_match": [],
+    "action_reason": "Skip. Weak match for your profile.",
+    "reasons": [],
+    "concerns": [
+      "Experience not confirmed",
+      "Target role not clearly matched",
+      "Education match not confirmed",
+      "Relevant skills not found"
+    ],
+    "url": "https://www.naukrigulf.com/associate-solution-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-aspen-technology-0-to-3-years-n-cd-10002444-jid-241226500660",
+    "original_job": {
+      "jobId": "28a4a2fd56e23b608ac80dba0f504a526fe0314c36fa0b01c833d703a5bbf43a",
+      "jobKey": "241226500660",
+      "title": "Associate Solution Consultant",
+      "company": "Aspen Technology",
+      "companyId": "10002444",
+      "location": "Al Madina Al Munawarah - Saudi Arabia",
+      "experienceMin": 0,
+      "experienceMax": 3,
+      "url": "https://www.naukrigulf.com/associate-solution-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-aspen-technology-0-to-3-years-n-cd-10002444-jid-241226500660",
+      "portalUrl": "https://www.naukrigulf.com/associate-solution-consultant-jobs-in-al-madina-al-munawarah-saudi-arabia-in-aspen-technology-0-to-3-years-n-cd-10002444-jid-241226500660",
+      "postedAt": "2026-12-24T10:42:55.000Z",
       "source": "naukrigulf.com"
     },
     "history_status": "SEEN"
